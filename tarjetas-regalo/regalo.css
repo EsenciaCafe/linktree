@@ -1,0 +1,122 @@
+:root {
+  color-scheme: light;
+  --paper: #faf6ee;
+  --ink: #36261e;
+  --muted: #68594d;
+  --wine: #813e39;
+  --line: #d7ccbc;
+  --serif: Georgia, 'Times New Roman', serif;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-underline-offset: .25em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--wine); outline-offset: 5px; }
+.wrap { width: min(1190px, 89%); margin-inline: auto; }
+.skip { position: absolute; top: .5rem; left: .5rem; z-index: 3; padding: 1rem; background: white; }
+.skip:not(:focus) { clip-path: inset(50%); }
+.masthead, footer { display: flex; justify-content: space-between; align-items: center; }
+.masthead { min-height: 84px; border-bottom: 1px solid var(--line); }
+.brand { display: inline-flex; padding-block: 10px; }
+.brand img { width: 110px; height: auto; }
+.masthead nav { display: flex; gap: clamp(16px, 3vw, 42px); }
+.masthead nav a, .more, footer a { text-decoration: none; }
+.masthead nav a, .more { display: inline-flex; gap: .55em; align-items: center; min-height: 44px; font-size: .88rem; font-weight: 600; }
+.masthead nav span { color: var(--wine); }
+.masthead a:hover, .more:hover, footer a:hover { text-decoration: underline; }
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1fr);
+  grid-template-areas: 'intro artwork' 'purchase artwork';
+  column-gap: clamp(36px, 6vw, 94px);
+  padding-block: clamp(28px, 4vw, 60px);
+}
+.intro { grid-area: intro; align-self: end; }
+.eyebrow, .card-top, .card-foot {
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+}
+.eyebrow { display: flex; align-items: center; gap: 12px; margin: 0 0 23px; color: var(--wine); }
+.rule { width: 31px; border-top: 1px solid; }
+h1, h2 { font-family: var(--serif); font-weight: 400; }
+h1 { margin: 0; font-size: clamp(4.8rem, 7.3vw, 7.45rem); line-height: .96; letter-spacing: -.062em; }
+h1 em { font-weight: 400; color: var(--wine); }
+.lead { max-width: 39ch; color: var(--muted); line-height: 1.65; margin: 23px 0 0; font-size: clamp(1rem, 1.25vw, 1.12rem); }
+.purchase { grid-area: purchase; align-self: start; padding-top: 25px; }
+.pending { display: flex; gap: 10px; align-items: center; margin: 0; line-height: 1.5; font-size: .95rem; font-weight: 600; }
+.status-dot { flex: 0 0 8px; height: 8px; border-radius: 100%; background: #a76b3d; }
+.more { color: var(--wine); margin-top: 8px; }
+.more span { margin-left: .3em; }
+.buy { display: inline-flex; align-items: center; justify-content: space-between; gap: 25px; min-height: 49px; padding: 14px 22px; background: var(--wine); color: #fffaf3; text-decoration: none; border-radius: 5px; font-weight: 700; }
+.buy:hover { background: #67302d; }
+.provider { margin: 10px 0 0; color: var(--muted); font-size: .85rem; line-height: 1.55; }
+.buy:not([href]), .buy:not([href]) + .provider, .buy[href] ~ .pending { display: none; }
+.artwork {
+  grid-area: artwork;
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1.12;
+  overflow: hidden;
+  border-radius: 3px;
+  background: #7d5034;
+}
+.food { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 49%; }
+.gift-card {
+  position: absolute;
+  left: 7%;
+  bottom: 8.5%;
+  width: 51%;
+  aspect-ratio: 1.66;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 4% 4.2% 3.3%;
+  border-radius: 7px;
+  background: #713833;
+  color: #fff2d6;
+  box-shadow: 0 9px 16px #21110c66;
+  transform: rotate(-8deg);
+  container-type: inline-size;
+}
+.gift-card::after { content: ''; position: absolute; inset: 5px; border: 1px solid #dfac9170; border-radius: 4px; pointer-events: none; }
+.card-top, .card-foot { display: flex; justify-content: space-between; align-items: center; }
+.card-top { font-size: clamp(6px, 3.9cqw, 11px); }
+.spark { font: 2em/1 var(--serif); }
+.card-signature { align-self: center; width: 66%; height: auto; filter: brightness(0) invert(95%) sepia(24%) saturate(520%) hue-rotate(323deg); }
+.card-foot { font-size: clamp(6px, 3.3cqw, 10px); letter-spacing: .12em; }
+.details { border-top: 1px solid var(--line); padding-block: clamp(30px, 4vw, 57px); display: grid; grid-template-columns: .86fr 1fr; gap: clamp(36px, 6vw, 94px); scroll-margin-top: 24px; }
+h2 { font-size: clamp(2.2rem, 3.7vw, 4rem); line-height: 1.08; letter-spacing: -.05em; margin: 0; }
+details { border-bottom: 1px solid var(--line); }
+summary { cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 55px; padding: 12px 0; line-height: 1.4; font-weight: 600; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: '+'; color: var(--wine); font: 1.5rem/1 var(--serif); }
+details[open] summary::after { content: '−'; }
+details p { margin: 0 26px 18px 0; color: var(--muted); line-height: 1.65; }
+details a { color: var(--wine); }
+footer { border-top: 1px solid var(--line); gap: 12px; color: var(--muted); font-size: .8rem; padding-block: 22px 30px; }
+footer a { padding-block: 8px; }
+@media (max-width: 720px) {
+  .wrap { width: min(89%, 520px); }
+  .masthead { min-height: 68px; }
+  .brand img { width: 87px; }
+  .masthead nav { gap: 14px; }
+  .masthead nav a { font-size: .8rem; gap: .25em; }
+  .hero { grid-template-columns: minmax(0, 1fr); grid-template-areas: 'intro' 'artwork' 'purchase'; padding-block: 32px 22px; }
+  .eyebrow { font-size: .65rem; margin-bottom: 15px; }
+  h1 { font-size: clamp(3.75rem, 12.5vw, 5.2rem); }
+  h1 br { display: none; }
+  .lead { line-height: 1.5; margin-top: 15px; }
+  .artwork { aspect-ratio: 1.47; margin-top: 22px; }
+  .food { object-position: center 61%; }
+  .purchase { padding-top: 21px; }
+  .details { grid-template-columns: minmax(0, 1fr); gap: 15px; padding-block: 26px 32px; }
+}
+@media (max-width: 370px) {
+  .wrap { width: 90%; }
+  .masthead nav { gap: 10px; }
+  .brand img { width: 77px; }
+}

@@ -14,8 +14,8 @@
   <meta property="og:description" content="Una tarjeta para regalar café y mini pancakes en Las Galletas. Elige entre cinco diseños y añade tu mensaje.">
   <meta property="og:image" content="https://esenciacafe.es/tarjetas-regalo/mini-pancakes.webp">
   <link rel="icon" type="image/png" href="./assets/esencia-logo-transparent-CndpRng2.png">
-  <script type="module" crossorigin src="./assets/index-DRPwXBgu.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D69ribHv.css">
+  <script type="module" crossorigin src="./assets/index-4992lIvq.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CbxkwdIG.css">
 </head>
 <body class="demo visit">
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -66,17 +66,17 @@
     </form>
     <form id="delivery" class="step" hidden novalidate autocomplete="off">
       <label>Correo de quien recibe el regalo
-        <input id="recipient" required type="email" placeholder="nombre@ejemplo.com" maxlength="254" inputmode="email" autocapitalize="none" spellcheck="false">
+        <input id="recipient" required type="email" placeholder="sofia@example.test" maxlength="254" inputmode="email" autocapitalize="none" spellcheck="false" aria-describedby="dataNotice">
       </label>
       <label>Repite el correo
         <input id="confirm" required type="email" placeholder="Confirma la dirección" maxlength="254" inputmode="email" autocapitalize="none" spellcheck="false">
       </label>
       <button id="sampleAddress" type="button">Usar un correo de ejemplo</button>
       <label>Dedicatoria <span class="optional">(opcional)</span>
-        <textarea id="note" rows="3" maxlength="180" placeholder="Para ese desayuno que tenemos pendiente…"></textarea>
+        <textarea id="note" rows="3" maxlength="180" spellcheck="false" aria-describedby="dataNotice" placeholder="Para ese desayuno que tenemos pendiente…"></textarea>
       </label>
       <div id="count">0 / 180</div>
-      <p class="sub">El correo y la dedicatoria se quedan en esta pestaña. No se enviará ningún mensaje.</p>
+      <p class="sub" id="dataNotice">El correo y la dedicatoria se quedan en esta pestaña. No se enviará ningún mensaje. <a href="#privacidad">Privacidad</a></p>
       <p class="error" id="deliveryError" role="alert"></p>
       <button class="primary" type="submit">Revisar regalo <svg aria-hidden="true"><use href="#arrow"/></svg></button>
       <button type="button" class="revise" id="editDesign">Cambiar diseño o importe</button>
@@ -98,12 +98,47 @@
   </main>
   <footer>
     <a href="https://maps.app.goo.gl/MLx2NdXCA6LpRxgu6"><svg aria-hidden="true"><use href="#pin"/></svg>Las Galletas · Tenerife</a>
+    <nav class="policy-links" aria-label="Información legal">
+      <a href="#privacidad">Privacidad</a>
+      <a href="#cookies">Cookies</a>
+    </nav>
     <a href="https://menu.esenciacafe.es/">Ver la carta <svg aria-hidden="true"><use href="#arrow"/></svg></a>
   </footer>
   <div class="sea" aria-hidden="true">
     <svg viewBox="0 0 1440 108" preserveAspectRatio="none">
       <path d="M0 13C216 13 263 104 596 70S977 92 1166 67Q1364 42 1440 4V108H0Z"/>
     </svg>
+  </div>
+  <dialog id="policySheet">
+    <button class="close" type="button" aria-label="Cerrar y volver a la tienda"><svg aria-hidden="true"><use href="#x"/></svg></button>
+  </dialog>
+  <div id="policies">
+    <section aria-labelledby="privacidad">
+      <h2 id="privacidad" tabindex="-1">Privacidad</h2>
+      <p class="policy-intro">Puedes probar el regalo sin usar el correo real de nadie.</p>
+      <h3>Al personalizar la tarjeta</h3>
+      <p>Tu navegador usa el diseño, el importe, el correo y la dedicatoria para mostrarte el regalo. Esencia Café no recibe esos datos. Esta vista previa no crea un pedido, no cobra y no envía correos.</p>
+      <p>Para borrar los datos, pulsa «Borrar y empezar de nuevo» en el resumen. También puedes cerrar la pestaña.</p>
+      <h3>Al visitar esta página</h3>
+      <p>GitHub Pages aloja esta página y registra tu dirección IP por seguridad. La base de este uso es el interés legítimo en proteger la web frente a abusos.</p>
+      <p>GitHub determina el plazo de conservación según la finalidad y sus obligaciones legales. Puede tratar datos en Estados Unidos. Consulta las garantías para las transferencias internacionales en su <a href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">declaración de privacidad</a>.</p>
+      <h3>Contacto y derechos</h3>
+      <p>Si nos escribes, Esencia Café usará tu correo y tu mensaje para responderte. Los conservaremos el tiempo necesario para gestionar la consulta y cumplir nuestras obligaciones legales.</p>
+      <p>Puedes solicitar acceso, rectificación, supresión, limitación, oposición o portabilidad cuando proceda. Escríbenos a <a href="mailto:esenciacafe.galletas@gmail.com">esenciacafe.galletas@gmail.com</a>. También puedes reclamar ante la <a href="https://www.aepd.es/" target="_blank" rel="noopener noreferrer">Agencia Española de Protección de Datos</a>.</p>
+    </section>
+    <section aria-labelledby="cookies">
+      <h2 id="cookies" tabindex="-1">Cookies</h2>
+      <p class="policy-intro">Esta vista previa funciona sin cookies.</p>
+      <h3>Mientras eliges tu regalo</h3>
+      <p>La tienda no usa herramientas de analítica ni publicidad. Tus elecciones se mantienen en esta pestaña, sin guardarse de forma permanente. No hay preferencias de cookies que configurar.</p>
+      <h3>Qué puede guardar el navegador</h3>
+      <p>El navegador puede conservar copias de imágenes, fuentes y otros archivos para cargar la página más rápido. Puedes borrarlas desde sus ajustes de privacidad.</p>
+      <h3>Si abres un enlace</h3>
+      <p>El mapa y la carta se abren solo cuando pulsas sus enlaces. Cada sitio tiene sus propias condiciones de privacidad y cookies.</p>
+      <p>Si tienes dudas, escríbenos a <a href="mailto:esenciacafe.galletas@gmail.com">esenciacafe.galletas@gmail.com</a>.</p>
+    </section>
+    <p class="policy-date">Esencia Café · <time datetime="2026-12-29">29 de diciembre de 2026</time></p>
+    <a class="policy-back" href="#">Volver a la tienda</a>
   </div>
   <dialog id="guide" aria-labelledby="guideTitle">
     <button class="close" aria-label="Cerrar ayuda"><svg aria-hidden="true"><use href="#x"/></svg></button>

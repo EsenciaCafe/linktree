@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fff9ee">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; frame-src 'none'; worker-src 'none'; connect-src 'none'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Regala un desayuno · Tarjetas regalo de Esencia Café</title>
+  <meta name="description" content="Elige el diseño y el importe de tu tarjeta regalo de Esencia Café. Añade una dedicatoria y descubre cómo quedará tu regalo.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Regala un buen día · Esencia Café">
+  <meta property="og:description" content="Una tarjeta para regalar café y mini pancakes en Las Galletas. Elige entre cinco diseños y añade tu mensaje.">
+  <meta property="og:image" content="https://esenciacafe.es/tarjetas-regalo/mini-pancakes.webp">
+  <link rel="icon" type="image/png" href="./assets/esencia-logo-transparent-CndpRng2.png">
+  <script type="module" crossorigin src="./assets/index-DRPwXBgu.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-D69ribHv.css">
+</head>
+<body class="demo visit">
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22S4 14 4 9a8 8 0 1 1 16 0c0 5-8 13-8 13Z"/><circle cx="12" cy="9" r="2.7"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M5 8C-1 10 0 17 12 17s13-7 7-9 M9 13l4 4-4 4 M7 11V4h10v7"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="https://esenciacafe.es/" aria-label="Esencia Café"><img alt="Esencia · Mini Pancakes & Coffee" src="./assets/esencia-logo-transparent-CndpRng2.png"></a>
+    <nav>
+      <a class="place" href="https://maps.app.goo.gl/MLx2NdXCA6LpRxgu6"><svg aria-hidden="true"><use href="#pin"/></svg>Cómo llegar</a>
+      <button id="help">Cómo funciona <svg aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4.5 2.6C12 12.4 12 13 12 14m0 2.7v.1"/></svg></button>
+    </nav>
+  </header>
+  <main data-step="design">
+    <div class="heading">
+      <p class="label">Tarjeta regalo</p>
+      <h1 tabindex="-1">Regala un <em>buen día.</em></h1>
+    </div>
+    <section class="studio" aria-label="Vista previa de tu regalo">
+      <div id="fan">
+        <div id="cards"></div>
+        <p id="artError" role="status" hidden>No se pudo cargar el diseño. Vuelve a abrir la página.</p>
+      </div>
+      <div class="chooser" role="group" aria-label="Elige un diseño"></div>
+      <p id="selected" hidden></p>
+      <blockquote hidden></blockquote>
+    </section>
+    <form id="design" class="step" novalidate>
+      <p class="lead">Elige la tarjeta y el importe. Nosotros ponemos el café y los mini pancakes.</p>
+      <fieldset>
+        <legend>Importe</legend>
+        <div id="amounts">
+          <button type="button" aria-pressed="false" data-value="15">15 €</button>
+          <button type="button" aria-pressed="true" data-value="25">25 €</button>
+          <button type="button" aria-pressed="false" data-value="40">40 €</button>
+          <button type="button" aria-pressed="false" data-value="50">50 €</button>
+          <button type="button" aria-pressed="false" data-value="other" aria-controls="custom">Otro</button>
+        </div>
+        <label id="custom" hidden>Importe en euros
+          <span><input id="amount" type="text" inputmode="decimal" maxlength="11" autocomplete="off" placeholder="Ej. 32,50" aria-describedby="priceError"> €</span>
+        </label>
+        <p class="error" id="priceError" role="alert"></p>
+      </fieldset>
+      <button class="primary" type="submit">Personalizar regalo <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <p class="notice">Vista previa · Sin cobros ni envíos</p>
+    </form>
+    <form id="delivery" class="step" hidden novalidate autocomplete="off">
+      <label>Correo de quien recibe el regalo
+        <input id="recipient" required type="email" placeholder="nombre@ejemplo.com" maxlength="254" inputmode="email" autocapitalize="none" spellcheck="false">
+      </label>
+      <label>Repite el correo
+        <input id="confirm" required type="email" placeholder="Confirma la dirección" maxlength="254" inputmode="email" autocapitalize="none" spellcheck="false">
+      </label>
+      <button id="sampleAddress" type="button">Usar un correo de ejemplo</button>
+      <label>Dedicatoria <span class="optional">(opcional)</span>
+        <textarea id="note" rows="3" maxlength="180" placeholder="Para ese desayuno que tenemos pendiente…"></textarea>
+      </label>
+      <div id="count">0 / 180</div>
+      <p class="sub">El correo y la dedicatoria se quedan en esta pestaña. No se enviará ningún mensaje.</p>
+      <p class="error" id="deliveryError" role="alert"></p>
+      <button class="primary" type="submit">Revisar regalo <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button type="button" class="revise" id="editDesign">Cambiar diseño o importe</button>
+    </form>
+    <section class="step" id="summary" hidden>
+      <p class="lead">Ya casi está. Comprueba el correo y tu dedicatoria.</p>
+      <dl>
+        <div><dt>Diseño</dt><dd id="designName"></dd></div>
+        <div><dt>Enviar a</dt><dd id="sendTo"></dd></div>
+        <div id="messageRow"><dt>Dedicatoria</dt><dd id="message"></dd></div>
+        <div class="total"><dt>Total</dt><dd id="total"></dd></div>
+      </dl>
+      <button type="button" class="primary" id="openMail">Ver cómo llega el regalo <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <p class="sub" role="status">Vista previa · El pago con SumUp está desactivado.</p>
+      <button type="button" id="edit" class="revise">Editar regalo</button>
+      <button type="button" class="revise" id="clear">Borrar y empezar de nuevo</button>
+    </section>
+    <noscript>Activa JavaScript para personalizar tu tarjeta o pídela en Esencia Café, Las Galletas.</noscript>
+  </main>
+  <footer>
+    <a href="https://maps.app.goo.gl/MLx2NdXCA6LpRxgu6"><svg aria-hidden="true"><use href="#pin"/></svg>Las Galletas · Tenerife</a>
+    <a href="https://menu.esenciacafe.es/">Ver la carta <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+  <div class="sea" aria-hidden="true">
+    <svg viewBox="0 0 1440 108" preserveAspectRatio="none">
+      <path d="M0 13C216 13 263 104 596 70S977 92 1166 67Q1364 42 1440 4V108H0Z"/>
+    </svg>
+  </div>
+  <dialog id="guide" aria-labelledby="guideTitle">
+    <button class="close" aria-label="Cerrar ayuda"><svg aria-hidden="true"><use href="#x"/></svg></button>
+    <h2 id="guideTitle">Cómo funciona</h2>
+    <h3>Elige tu regalo</h3>
+    <p>Toca la tarjeta para ver los cinco diseños en grande. Elige el que más te guste y decide cuánto quieres regalar.</p>
+    <h3>Escribe tu mensaje</h3>
+    <p>Indica el correo de quien recibirá el regalo y añade unas palabras si te apetece. En esta vista previa puedes usar un correo de ejemplo.</p>
+    <h3>Abre el regalo</h3>
+    <p>Podrás ver el correo y girar la tarjeta para descubrir el QR de muestra. La compra está desactivada. No se cobra, no se envía ningún mensaje y el QR no tiene valor de canje.</p>
+  </dialog>
+  <dialog id="present" aria-labelledby="presentTitle">
+    <div class="preview-bar">
+      <button class="prev-mail" type="button" aria-label="Volver al correo" hidden><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <h2 id="presentTitle">Así llega el correo</h2>
+      <button class="close" type="button" aria-label="Cerrar y volver al regalo"><svg aria-hidden="true"><use href="#x"/></svg></button>
+    </div>
+    <div class="preview-scroll">
+      <div id="letter"></div>
+      <div id="previewGift" class="menu-card" hidden>
+        <h3>Un regalo <em>para ti.</em></h3>
+        <section class="postcard" aria-label="Tarjeta regalo">
+        <div class="stage">
+          <button id="card" type="button" aria-label="Girar la tarjeta para ver el QR" aria-pressed="false">
+            <span class="turn" aria-hidden="true">
+              <span class="face front">
+                <span class="fallback">Esencia Café</span>
+                <img id="cover" width="1024" height="646" draggable="false" alt="">
+              </span>
+              <span class="face back">
+                <span class="print">
+                  <span class="signature"></span>
+                  <span class="seal"></span>
+                  <span class="edition">Las Galletas</span>
+                </span>
+                <span id="qr"></span>
+              </span>
+            </span>
+          </button>
+        </div>
+        <div class="caption">
+          <span id="hint"><svg aria-hidden="true"><use href="#rotate"/></svg><span>Toca la tarjeta para girarla</span></span>
+        </div>
+      </section>
+        <p id="quote"></p>
+        <div class="preview-balance">Importe de muestra <strong></strong></div>
+        <p class="sub">Este QR de ejemplo no tiene valor de canje.</p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>

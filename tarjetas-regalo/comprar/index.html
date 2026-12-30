@@ -14,8 +14,8 @@
   <meta property="og:description" content="Una tarjeta para regalar café y mini pancakes en Las Galletas. Elige entre cinco diseños y añade tu mensaje.">
   <meta property="og:image" content="https://esenciacafe.es/tarjetas-regalo/mini-pancakes.webp">
   <link rel="icon" type="image/png" href="./assets/esencia-logo-transparent-CndpRng2.png">
-  <script type="module" crossorigin src="./assets/index-4992lIvq.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CbxkwdIG.css">
+  <script type="module" crossorigin src="./assets/index-DOINyDXn.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Ch_6PWay.css">
 </head>
 <body class="demo visit">
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -48,7 +48,7 @@
     <form id="design" class="step" novalidate>
       <p class="lead">Elige la tarjeta y el importe. Nosotros ponemos el café y los mini pancakes.</p>
       <fieldset>
-        <legend>Importe</legend>
+        <legend>Importe<small class="gift-validity">Sin caducidad</small></legend>
         <div id="amounts">
           <button type="button" aria-pressed="false" data-value="15">15 €</button>
           <button type="button" aria-pressed="true" data-value="25">25 €</button>
@@ -56,7 +56,7 @@
           <button type="button" aria-pressed="false" data-value="50">50 €</button>
           <button type="button" aria-pressed="false" data-value="other" aria-controls="custom">Otro</button>
         </div>
-        <label id="custom" hidden>Importe en euros
+        <label id="custom" hidden><span class="amount-title">Importe en euros</span>
           <span><input id="amount" type="text" inputmode="decimal" maxlength="11" autocomplete="off" placeholder="Ej. 32,50" aria-describedby="priceError"> €</span>
         </label>
         <p class="error" id="priceError" role="alert"></p>
